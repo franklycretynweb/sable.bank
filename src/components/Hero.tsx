@@ -3,9 +3,12 @@ export default function Hero() {
     <section
       className="relative bg-[#0a0a0a] min-h-screen flex items-center justify-center overflow-hidden pt-32 pb-48 md:pt-0 md:pb-0"
     >
+      {/* Top gradient scrim for navbar readability (desktop) */}
+      <div className="hidden md:block absolute top-0 left-0 right-0 h-[120px] z-[11] pointer-events-none" style={{ background: "linear-gradient(to bottom, #0a0a0a 0%, #0a0a0a 30%, transparent 100%)" }} />
+
       {/* Light floating card (top left) - Responsive positioning */}
       <div 
-        className="absolute top-[-20px] left-[-60px] md:top-[-25%] md:left-[50%] md:-translate-x-[120%] w-[280px] h-[180px] md:w-[600px] md:h-[380px] rounded-[16px] md:rounded-[24px] pointer-events-none transform -rotate-[15deg] md:-rotate-[25deg]"
+        className="absolute top-[-20px] left-[-60px] md:top-[-15%] md:left-[50%] md:-translate-x-[120%] w-[280px] h-[180px] md:w-[600px] md:h-[380px] rounded-[16px] md:rounded-[24px] pointer-events-none transform -rotate-[15deg] md:-rotate-[25deg]"
         style={{
           background: "linear-gradient(135deg, #ffffff 0%, #f0f4f8 100%)",
           boxShadow: "0 10px 30px rgba(0,0,0,0.5), inset 0 0 0 1px rgba(255,255,255,0.5)",
@@ -17,8 +20,8 @@ export default function Hero() {
         </div>
         <div className="absolute top-4 right-4 md:top-8 md:right-8 w-8 h-6 md:w-14 md:h-10 rounded-md opacity-20 bg-gray-400" />
         <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 flex">
-          <div className="w-8 h-4 md:w-12 md:h-7 bg-[#ff3b30] rounded-full inline-block mr-[-8px] md:mr-[-12px] opacity-90 mix-blend-multiply" />
-          <div className="w-8 h-4 md:w-12 md:h-7 bg-[#ffcc00] rounded-full inline-block opacity-90 mix-blend-multiply" />
+          <div className="w-6 h-6 md:w-10 md:h-10 bg-[#ff3b30] rounded-full inline-block mr-[-6px] md:mr-[-10px] opacity-90 mix-blend-multiply" />
+          <div className="w-6 h-6 md:w-10 md:h-10 bg-[#ffcc00] rounded-full inline-block opacity-90 mix-blend-multiply" />
         </div>
       </div>
 
@@ -38,8 +41,8 @@ export default function Hero() {
         }} />
         <div className="absolute top-4 left-4 md:top-8 md:left-8 w-8 h-6 md:w-14 md:h-10 rounded-md opacity-20 border border-white" />
         <div className="absolute bottom-4 right-4 md:bottom-10 md:right-10 flex">
-          <div className="w-8 h-4 md:w-12 md:h-7 bg-[#ff3b30] rounded-full inline-block mr-[-8px] md:mr-[-12px] opacity-90 mix-blend-screen" />
-          <div className="w-8 h-4 md:w-12 md:h-7 bg-[#ffcc00] rounded-full inline-block opacity-90 mix-blend-screen" />
+          <div className="w-6 h-6 md:w-10 md:h-10 bg-[#ff3b30] rounded-full inline-block mr-[-6px] md:mr-[-10px] opacity-90 mix-blend-screen" />
+          <div className="w-6 h-6 md:w-10 md:h-10 bg-[#ffcc00] rounded-full inline-block opacity-90 mix-blend-screen" />
         </div>
       </div>
 

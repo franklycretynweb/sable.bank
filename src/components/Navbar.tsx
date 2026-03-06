@@ -6,7 +6,7 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-transparent py-6">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-transparent py-4 md:py-5">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between">
           
@@ -42,7 +42,7 @@ export default function Navbar() {
           <div className="hidden md:flex justify-end w-[150px]">
             <a
               href="#"
-              className="bg-white text-black text-[11px] font-bold tracking-[0.1em] px-6 py-3 rounded-full hover:bg-gray-200 transition-colors"
+              className="bg-white text-black text-[11px] font-bold tracking-[0.1em] px-5 py-2.5 rounded-full hover:bg-gray-200 transition-colors"
             >
               OTWÓRZ KONTO
             </a>
